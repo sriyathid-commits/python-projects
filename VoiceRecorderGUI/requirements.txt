@@ -1,0 +1,3 @@
+"sounddevice" 
+"scipy" 
+"playsound==1.2.2" 
