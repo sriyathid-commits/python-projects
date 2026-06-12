@@ -1,0 +1,16 @@
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+.venv/ 
+venv/ 
+env/ 
+*.egg-info/ 
+dist/ 
+build/ 
+*.log 
+*.sqlite3 
+.ipynb_checkpoints/ 
+.DS_Store 
+Thumbs.db 
+result.jpg 
